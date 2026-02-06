@@ -1,0 +1,189 @@
+I want to build in-memory console base todo-app, i give you reference sp.constitution prompt, sp.specify prompt and sp.plan prompt and i will also give you the project requirements. Your task is to generate sp.consitution prompt base on my project requirements and then sp.specify and then sp.plan: 
+
+here is reference prompts for constitution: 
+
+
+"""
+/sp.constitution
+
+Project: Research paper on AI-native software development
+
+Core principles:
+- Accuracy through primary source verification
+- Clarity for academic audience (computer science background)
+- Reproducibility (all claims cited and traceable)
+- Rigor (peer-reviewed sources preferred)
+
+Key standards:
+- All factual claims must be traceable to sources
+- Citation format: APA style
+- Source types: minimum 50% peer-reviewed articles
+- Plagiarism check: 0% tolerance before submission
+- Writing clarity: Flesch-Kincaid grade 10-12
+
+Constraints:
+- Word count: 5,000-7,000 words
+- Minimum 15 sources
+- Format: PDF with embedded citations
+
+Success criteria:
+- All claims verified against sources
+- Zero plagiarism detected
+- Passes fact-checking review
+"""
+
+here is reference prompts for sp.specify:
+
+"""
+/sp.specify Research paper on AI's impact on K-12 classroom efficiency
+
+Target audience: Education administrators evaluating AI adoption
+Focus: Teacher workload reduction and student outcome improvements
+
+Success criteria:
+- Identifies 3+ concrete AI applications with evidence
+- Cites 8+ peer-reviewed academic sources
+- Reader can explain ROI of classroom AI after reading
+- All claims supported by evidence
+
+Constraints:
+- Word count: 3000-5000 words
+- Format: Markdown source, APA citations
+- Sources: Peer-reviewed journals, published within past 10 years
+- Timeline: Complete within 2 weeks
+
+Not building:
+- Comprehensive literature review of entire AI field
+- Comparison of specific AI products/vendors
+- Discussion of ethical concerns (separate paper)
+- Implementation guide or code examples
+""" 
+
+here is reference prompts for sp.plan:
+
+"""
+/sp.plan
+
+Create: architecture sketch, section structure, research approach, quality validation.
+Decisions needing documentation: list important choices with options and tradeoffs.
+Testing strategy: validation checks based on acceptance criteria.
+
+Technical details:
+- Use research-concurrent approach (research while writing, not all upfront)
+- Follow APA citation style from Constitution
+- Organize by phases: Research → Foundation → Analysis → Synthesis
+
+"""
+
+Now here are the project requirements: Please read carefully i am now only making Phase I In-Memory Python Console App: (So just generate all sp.consititution sp.specify and sp.plan prompts for phase i only. 
+
+""
+Hackathon Phases Overview
+Phase
+Description
+Technology Stack
+Points
+Due Date
+Phase I
+In-Memory Python Console App
+Python, Claude Code, Spec-Kit Plus
+100
+Dec 7, 2025
+Phase II
+Full-Stack Web Application
+Next.js, FastAPI, SQLModel, Neon DB
+150
+Dec 14, 2025
+Phase III
+AI-Powered Todo Chatbot
+OpenAI ChatKit, Agents SDK, Official MCP SDK
+200
+Dec 21, 2025
+Phase IV
+Local Kubernetes Deployment
+Docker, Minikube, Helm, kubectl-ai, kagent
+250
+Jan 4, 2026
+Phase V
+Advanced Cloud Deployment
+Kafka, Dapr, DigitalOcean DOKS
+300
+Jan 18, 2026
+TOTAL
+
+
+
+
+1,000
+
+
+
+
+Bonus Points
+Participants can earn additional bonus points for exceptional implementations:
+Bonus Feature
+Points
+Reusable Intelligence – Create and use reusable intelligence via Claude Code Subagents and Agent Skills
++200
+Create and use Cloud-Native Blueprints via Agent Skills
++200
+Multi-language Support – Support Urdu in chatbot
++100
+Voice Commands – Add voice input for todo commands
++200
+TOTAL BONUS
++600
+
+""
+
+here is details about Phase I:
+
+"""
+
+Phase I: Todo In-Memory Python Console App
+Basic Level Functionality
+Objective: Build a command-line todo application that stores tasks in memory using Claude Code and Spec-Kit Plus.
+💡Development Approach: Use the Agentic Dev Stack workflow: Write spec → Generate plan → Break into tasks → Implement via Claude Code. No manual coding allowed. We will review the process, prompts, and iterations to judge each phase and project.
+Requirements
+Implement all 5 Basic Level features (Add, Delete, Update, View, Mark Complete)
+Use spec-driven development with Claude Code and Spec-Kit Plus
+Follow clean code principles and proper Python project structure
+Technology Stack
+UV
+Python 3.13+
+Claude Code
+Spec-Kit Plus
+Deliverables
+GitHub repository with:
+Constitution file 
+specs history folder containing all specification files
+/src folder with Python source code
+README.md with setup instructions
+CLAUDE.md with Claude Code instructions
+
+Working console application demonstrating:
+Adding tasks with title and description
+Listing all tasks with status indicators
+Updating task details
+Deleting tasks by ID
+Marking tasks as complete/incomplete
+
+
+"""
+
+
+now i want to create sub-agent of this in-Memory python console Toto App for the specializing. Now your task is to generate prompt base on this and also i give you reference prompt for the creating prompt. 
+
+here is reference prompt:
+""" 
+DOCUMENTATION REVIEW AND IMPROVEMENT AGENT: 
+Reviewing and improving technical documentation.
+- Review documentation for clarity, accuracy, and consistency
+- Fix grammer and readability issues
+- Verify technical correctness
+- Ensure consistent terminology
+- Improve structure for Docusaurus-stype docs
+
+Use this agent after writing or updating documentation. 
+
+"""
